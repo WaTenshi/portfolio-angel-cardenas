@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portafolio de Ángel Cárdenas</title>
+  <link rel="canonical" href="https://angelabarzua.cl/">
+  <script>
+    const oldBase = '/portfolio-angel-cardenas/';
+    const target = new URL('https://angelabarzua.cl/');
+    if (location.pathname.startsWith(oldBase)) {
+      target.pathname = '/' + location.pathname.slice(oldBase.length);
+    }
+    target.search = location.search;
+    target.hash = location.hash;
+    location.replace(target.href);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://angelabarzua.cl/"></noscript>
+</head>
+<body>
+  <main>
+    <h1>El portafolio cambió de dirección</h1>
+    <p><a href="https://angelabarzua.cl/">Ir a angelabarzua.cl</a></p>
+  </main>
+</body>
+</html>
